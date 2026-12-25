@@ -12,7 +12,7 @@ A maquete é ilustrativa e não tem caráter oficial. Ela não serve para medir 
 | `dados/maquete.json` | textos, medidas e fontes das fichas, túneis, cidades, passeios e créditos |
 | `dados/manifesto.json` | lista dos pedaços de terreno e dos modelos de cada um |
 | `dados/*.relevo`, `*.webp` e `*_agua.png` | relevo, imagem do terreno e água das áreas maiores |
-| `dados/*.pac` | relevo, imagem e água em volta das estruturas; os mais próximos trazem também árvores e casas |
+| `dados/*.entorno` | relevo, imagem e água em volta das estruturas; os mais próximos trazem também árvores e casas |
 | `dados/*.modelo` | modelos 3D das usinas, barragens, elevatórias e bocas de túnel |
 | `dados/rios.json`, `setas.json` e `pontes.json` | rios, sentido da água e pontes |
 | `dados/mascara_bacia.png` | contorno das bacias |
